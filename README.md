@@ -33,3 +33,7 @@
 | **解説記事（全体像編）** | [組織にはびこる「効率化」という名の呪いを解くために（Qiita）](https://qiita.com/maosagontin/items/4f19442c8f79a0b388a1) | 現場の課題から俯瞰する Runtime と DSE の繋がり |
 | **解説記事（ランタイム編）** | [グルーコード統治と低エントロピー設計（Qiita）](https://qiita.com/maosagontin/items/52c5b9dfa5142037cd3d) | グルーコード統治と低エントロピー設計の解説 |
 | **解説記事（DSE編）** | [Auto-Pilot DSE v4.0 の設計記録（Qiita）](https://qiita.com/maosagontin/private/fc41e8987fcb8a11f504) | LLMを安全に保守へ使うためのハーネス設計の解説 |
+
+## 公開の目的
+
+本リポジトリは、Auto-Pilot DSE の設計思想・構成要件・運用標準の先行記録（防衛公開）および設計共有を目的として公開しています。
