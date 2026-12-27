@@ -7,9 +7,9 @@
 
 ## 収録資料（PDF）
 
-* [Auto-Pilotの設計思想と全体構造 — 何を目指し、なぜこの形なのか](https://github.com/あなたのユーザー名/auto-pilot-docs/blob/main/auto-pilot-design-overview.pdf)
+* [Auto-Pilotの設計思想と全体構造 — 何を目指し、なぜこの形なのか](https://github.com/maosa-gontin/auto-pilot-docs/blob/main/auto-pilot-design-overview.pdf)
   * 原理原則（低エントロピー設計）、人間とAIの協働モデル（AICP）、責務分離（L5〜L1）、保守・構造化ログの実例、用語集
-* [Auto-Pilot 構想・分析資料](https://github.com/あなたのユーザー名/auto-pilot-docs/blob/main/auto-pilot-whitepaper.pdf)
+* [Auto-Pilot 構想・分析資料](https://github.com/maosa-gontin/auto-pilot-docs/blob/main/auto-pilot-whitepaper.pdf)
   * グルーコードの定義と課題、仮想OS内蔵ミドルウェアの2層構造、DryRunガード（業務ツイン）、運用価値と適用スコープ
 
 ## 主要な構成要件（キーワード）
