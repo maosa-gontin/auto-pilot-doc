@@ -1,2 +1,22 @@
-# auto-pilot-doc
-AutoPilotの資料など
+# Auto-Pilot Design Documents
+
+業務自動化・グルーコード統治基盤 **Auto-Pilot** の設計思想、全体構造、および構想・分析資料をまとめた公開ドキュメントリポジトリです。
+
+* **初版公開日**：2026年12月27日
+* **本体ライセンス方針**：AGPL（公開準備中 / リポジトリ公開時にリンク追記）
+
+## 収録資料（PDF）
+
+* [Auto-Pilotの設計思想と全体構造 — 何を目指し、なぜこの形なのか](https://github.com/あなたのユーザー名/auto-pilot-docs/blob/main/auto-pilot-design-overview.pdf)
+  * 原理原則（低エントロピー設計）、人間とAIの協働モデル（AICP）、責務分離（L5〜L1）、保守・構造化ログの実例、用語集
+* [Auto-Pilot 構想・分析資料](https://github.com/あなたのユーザー名/auto-pilot-docs/blob/main/auto-pilot-whitepaper.pdf)
+  * グルーコードの定義と課題、仮想OS内蔵ミドルウェアの2層構造、DryRunガード（業務ツイン）、運用価値と適用スコープ
+
+## 主要な構成要件（キーワード）
+
+* 低エントロピー設計 / LEA / LEBC（5工程）
+* AICP（AI Collaboration Protocol）/ EDDP（Excel-Driven Dispatcher Pattern）/ PEDD（ローカル完結原則）
+* 仮想OS内蔵ミドルウェア（外向き境界層・エアロック / 内向きRuntime & DSE）
+* AIの知性と進行・実行・承認権限の分離（DSE多段コンパイラ・決定論的検証 / HSE承認ゲート）
+* 状態分離（「完了」「失敗」「結果不明」の区別）とDryRunガード（業務ツイン）
+* 構造化ログ・診断スナップショット（三重サニタイズ・Gate 1・データ契約による差分修復）
