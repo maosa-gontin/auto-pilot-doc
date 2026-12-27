@@ -20,3 +20,15 @@
 * AIの知性と進行・実行・承認権限の分離（DSE多段コンパイラ・決定論的検証 / HSE承認ゲート）
 * 状態分離（「完了」「失敗」「結果不明」の区別）とDryRunガード（業務ツイン）
 * 構造化ログ・診断スナップショット（三重サニタイズ・Gate 1・データ契約による差分修復）
+
+## プロジェクト構成・関連リンク
+
+本プロジェクトは、実行環境（Runtime）とエンジニアリング基盤（DSE）のペアで構成されています。すべての公開リポジトリ・設計資料・解説記事の一覧は以下のとおりです。
+
+| 区分 | リポジトリ / 記事 | 内容 |
+| :--- | :--- | :--- |
+| **ランタイム本体（AGPL）** | [auto-pilot-rpa](https://github.com/maosa-gontin/auto-pilot-rpa) | Auto-Pilot 実行環境ソースコード |
+| **全体・ランタイム設計資料** | [auto-pilot-doc](https://github.com/maosa-gontin/auto-pilot-doc) | 設計思想・全体構造PDF、構想・分析資料PDF |
+| **DSE 設計・運用資料** | [auto-pilot-dse-doc](https://github.com/maosa-gontin/auto-pilot-dse-doc) | DSE v4.0（Digital Systems Engineer / AI副官）設計・運用概要PDF |
+| **解説記事（ランタイム編）** | [グルーコード統治と低エントロピー設計（Qiita）](https://qiita.com/maosagontin/items/52c5b9dfa5142037cd3d) | グルーコード統治と低エントロピー設計の解説 |
+| **解説記事（DSE編）** | [Auto-Pilot DSE v4.0 の設計記録（Qiita）](https://qiita.com/maosagontin/private/fc41e8987fcb8a11f504) | LLMを安全に保守へ使うためのハーネス設計の解説 |
