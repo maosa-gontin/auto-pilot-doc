@@ -3,7 +3,7 @@
 業務自動化・グルーコード統治基盤 **Auto-Pilot** の設計思想、全体構造、および構想・分析資料をまとめた公開ドキュメントリポジトリです。
 
 * **初版公開日**：2026年12月27日
-* **本体ライセンス方針**：AGPL（公開準備中 / リポジトリ公開時にリンク追記）
+* **本体リポジトリ・ライセンス**：[maosa-gontin/auto-pilot-rpa](https://github.com/maosa-gontin/auto-pilot-rpa)（AGPL）
 
 ## 収録資料（PDF）
 
